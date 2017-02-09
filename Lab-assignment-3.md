@@ -9,7 +9,7 @@ output: Clusters formed based on the distance from the centroid.
 Linear regression:
 It gives a relationship between the dependent and independent variable.
 
-Input: .data file
+Input: .data file It contains the information about some trained data like movement the animals and their eating habits 
 
-output: Suspicious event possibility
+output: what kind of activities chimpanzees are doing at a specific time.
 
