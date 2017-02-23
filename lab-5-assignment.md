@@ -1,5 +1,7 @@
-1)
-Description of dataset: Trained data I have given the images of different breeds of dogs like the bull dog, labrador, Yorkshire, german Sheperd as my trained data.
+1)Image classification with Machine learning:
+I used NavieBayesModel as the classification model and for clustering,it k-Means
+Input: image data set
+Description of dataset: Trained data I have given the images of different breeds of dogs like the bulldog, labrador, Yorkshire, german Sheperd as my trained data.
 
 Test data In the test data, I have given the images of dogs with human beings.
 
