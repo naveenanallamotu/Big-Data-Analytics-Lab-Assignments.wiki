@@ -74,6 +74,18 @@ Confusion Matrix:
 1.0  0.0  0.0  
 1.0  0.0  0.0  
 1.0  0.0  0.0  
+The accuracy of the both model is 0.333
+Android App image classification
+This project is creating the android app which classifies the image with Clarifai API
+
+In this Clarifai API has its default model and the test data I send is car and airplane images and it predicted correctly
+ outputs are included in the outputlab6screenshots folder
+
+Image detection in mobile through spark API
+
+A server is running in my computer and the Client program needs to run in the mobile. for this, I connect my server to the mobile through Android APP  
+
+And the 
 
 
 
