@@ -83,9 +83,20 @@ In this Clarifai API has its default model and the test data I send is car and a
 
 Image detection in mobile through spark API
 
-A server is running in my computer and the Client program needs to run in the mobile. for this, I connect my server to the mobile through Android APP  
+A server is running on my computer and the Client program needs to run in the mobile. for this, I connect my server to the mobile through Android APP
 
-And the 
+First, we need to open a port for 8081 for npm web client and need to run the program in Android Studio and image classification model. The images in client need to be predicted Input: Breeds of dogs. Output: prediction of breed of given dog(Screenshot will be given in the output screenshots  folder)
+
+For this, we need to train the data 
+
+training data set contains breeds of dogs like the * labrador
+                                               *Yorkshire
+                                               *german shep
+                                               *bulldog
+I the testing data same file with different images were given and in the mobile browser it is predicting the images
+
+
+
 
 
 
