@@ -1,4 +1,7 @@
 SoftMAX:The softmax function is often used in the final layer of neural networks, which are applied to classification problems. Such networks are commonly trained under a log loss (or cross-entropy) regime, giving a non-linear variant of multinomial logistic regression.
+Dataset Used: not MNIST dataset.
+It is dataset consist of image recognition alphabets A-j of fonts glyphs
+
 output:
 W:0
 b:0
@@ -20,9 +23,6 @@ b:0
        [ 0.,  0.,  0., ...,  0.,  0.,  0.]], dtype=float32), array([-0.12083826,  0.34613648, -0.06554206, -0.10853149,  0.15052801,
         0.35588327,  0.03467567,  0.29244319, -0.73854357, -0.14621109], dtype=float32)]
 0.9066
-
-
-
 
 2) google Cardboard APP:
 Cardboard puts virtual reality on your smartphone. The Cardboard app helps you launch your favorite VR experiences, discover new apps, and set up a viewer. Earth: Fly where your fancy takes you on Google Earth.
