@@ -20,4 +20,13 @@ airplanes side (score = 0.13453)
 
 We can find the graph and histograms in the documentation folder
 
+The LeNet5 architecture was fundamental, in particular the insight that image features are distributed across the entire image, and convolutions with learnable parameters are an effective way to extract similar features at multiple location with few parameters. At the time there was no GPU to help training, and even CPUs were slow. Therefore being able to save parameters and computation was a key advantage. This is in contrast to using each pixel as a separate input of a large multi-layer neural network. LeNet5 explained that those should not be used in the first layer, because images are highly spatially correlated, and using individual pixel of the image as separate input features would not take advantage of these correlations.
+
+Data Set: The data set that I have taken is of:
+
+motor cycle
+airplanes
+car markus
+Which I have given as test and validation sets to the Reception layer which generated the graphs which are in Output Screen shots of the the corresponding folders of the programs
+
 
